@@ -1,0 +1,16 @@
+{"timestamp":"00:00:01.372","source":"Server","level":"LOG","message":"- Cache Components enabled"}
+{"timestamp":"00:00:01.372","source":"Server","level":"LOG","message":"- Partial Prefetching enabled"}
+{"timestamp":"00:00:01.372","source":"Server","level":"LOG","message":"- Experiments (use with caution):"}
+{"timestamp":"00:00:01.372","source":"Server","level":"LOG","message":"  ✓ agentFeedback"}
+{"timestamp":"00:00:01.372","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:21.732","source":"Server","level":"LOG","message":"✓ Compiled in 24ms"}
+{"timestamp":"00:00:42.326","source":"Server","level":"LOG","message":"✓ Compiled in 19ms"}
+{"timestamp":"00:02:30.734","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:02:31.234","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:02:31.243","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:02:31.247","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:02:31.416","source":"Browser","level":"ERROR","message":"Uncaught PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:02:31.417","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught PageNotFoundError: Cannot find module for page: route not found /_not-found/page\\u001b[39m\""}
+{"timestamp":"00:02:35.968","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload when ./node_modules/next/dist/shared/lib/router/router.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload"}
+{"timestamp":"00:02:36.110","source":"Browser","level":"ERROR","message":"Uncaught Error: ./app/page.tsx\nError: page.tsx doesn't have a root layout. To fix this error, make sure every page has a root layout.\n\n    at Array.map (<anonymous>)"}
+{"timestamp":"00:02:36.111","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: ./app/page.tsx\\nError: page.tsx doesn't have a root layout. To fix this error, make sure every page has a root layout.\\n\\u001b[39m\\n\\u001b[31m    at Array.map (<anonymous>)\\u001b[39m\""}
